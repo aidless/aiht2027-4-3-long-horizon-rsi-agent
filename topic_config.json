@@ -1,0 +1,18 @@
+{
+  "code": "4.3",
+  "title": "Long-Horizon RSI：在长程任务中持续自我改进的 Agent",
+  "direction": "方向四 · 递归自我改进（RSI）",
+  "required_packages": [
+    "transformers",
+    "torch"
+  ],
+  "required_commands": [
+    "git"
+  ],
+  "required_paths": [
+    "data/tasks"
+  ],
+  "hardware_notes": [
+    "三种规模模型推理算力待确认；任务环境先本地搭"
+  ]
+}
