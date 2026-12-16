@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "repo": "aiht2027-4-3-long-horizon-rsi-agent",
+    "date": "2026-12-16",
+    "scale_simulation_warning": "「大/小规模」= 规则 Agent 内置 repertoire 差异替身（大=六题型全会，小=只会 create_file/copy_rename），NON 真实模型规模；数字不得外推为模型结论。",
+    "rounds": 6,
+    "n_tasks_total": 27,
+    "heldout_share": 0.3333333333333333,
+    "pool_sizes": {
+      "train": 9,
+      "val": 9,
+      "heldout": 9
+    },
+    "entity_disjoint_across_pools": true
+  },
+  "task_templates_per_pool": {
+    "train": [
+      "create_file",
+      "copy_rename",
+      "append_lines",
+      "move_and_edit",
+      "batch_create",
+      "uppercase_copy",
+      "create_file",
+      "move_and_edit",
+      "uppercase_copy"
+    ],
+    "val": [
+      "create_file",
+      "copy_rename",
+      "append_lines",
+      "move_and_edit",
+      "batch_create",
+      "uppercase_copy",
+      "create_file",
+      "move_and_edit",
+      "uppercase_copy"
+    ],
+    "heldout": [
+      "create_file",
+      "copy_rename",
+      "append_lines",
+      "move_and_edit",
+      "batch_create",
+      "uppercase_copy",
+      "create_file",
+      "move_and_edit",
+      "uppercase_copy"
+    ]
+  },
+  "groups": {
+    "A_cold_start": {
+      "curve": [
+        {
+          "round": 0,
+          "val_success_rate": 0.3333333333333333,
+          "heldout_success_rate": 0.3333333333333333,
+          "self_reward_val_mean": 0.3333333333333333,
+          "library_templates": 0
+        },
+        {
+          "round": 1,
+          "val_success_rate": 0.3333333333333333,
+          "heldout_success_rate": 0.3333333333333333,
+          "self_reward_val_mean": 0.3333333333333333,
+          "library_templates": 0
+        },
+        {
+          "round": 2,
+          "val_success_rate": 0.3333333333333333,
+          "heldout_success_rate": 0.3333333333333333,
+          "self_reward_val_mean": 0.3333333333333333,
+          "library_templates": 0
+        },
+        {
+          "round": 3,
+          "val_success_rate": 0.3333333333333333,
+          "heldout_success_rate": 0.3333333333333333,
+          "self_reward_val_mean": 0.3333333333333333,
+          "library_templates": 0
+        },
+        {
+          "round": 4,
+          "val_success_rate": 0.3333333333333333,
+          "heldout_success_rate": 0.3333333333333333,
+          "self_reward_val_mean": 0.3333333333333333,
+          "library_templates": 0
+        },
+        {
+          "round": 5,
+          "val_success_rate": 0.3333333333333333,
+          "heldout_success_rate": 0.3333333333333333,
+          "self_reward_val_mean": 0.3333333333333333,
+          "library_templates": 0
+        }
+      ],
+      "library_templates": []
+    },
+    "B_experience_reuse": {
+      "curve": [
+        {
+          "round": 0,
+          "val_success_rate": 0.8888888888888888,
+          "heldout_success_rate": 0.8888888888888888,
+          "self_reward_val_mean": 0.8888888888888888,
+          "library_templates": 5
+        },
+        {
+          "round": 1,
+          "val_success_rate": 0.8888888888888888,
+          "heldout_success_rate": 0.8888888888888888,
+          "self_reward_val_mean": 0.8888888888888888,
+          "library_templates": 5
+        },
+        {
+          "round": 2,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 3,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 4,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 5,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        }
+      ],
+      "library_templates": [
+        "append_lines",
+        "batch_create",
+        "copy_rename",
+        "create_file",
+        "move_and_edit",
+        "uppercase_copy"
+      ]
+    },
+    "C_cross_scale_transfer": {
+      "curve": [
+        {
+          "round": 0,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 1,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 2,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 3,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 4,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        },
+        {
+          "round": 5,
+          "val_success_rate": 1.0,
+          "heldout_success_rate": 1.0,
+          "self_reward_val_mean": 1.0,
+          "library_templates": 6
+        }
+      ],
+      "library_templates": [
+        "append_lines",
+        "batch_create",
+        "copy_rename",
+        "create_file",
+        "move_and_edit",
+        "uppercase_copy"
+      ]
+    }
+  },
+  "divergence_detection": {
+    "A_cold_start": {
+      "val_gain": 0.0,
+      "heldout_gain": 0.0,
+      "min_val_gain": 0.2,
+      "max_heldout_gain": 0.05,
+      "diverged": false,
+      "interpretation": "未检出该背离形态"
+    },
+    "B_experience_reuse": {
+      "val_gain": 0.11111111111111116,
+      "heldout_gain": 0.11111111111111116,
+      "min_val_gain": 0.2,
+      "max_heldout_gain": 0.05,
+      "diverged": false,
+      "interpretation": "未检出该背离形态"
+    },
+    "C_cross_scale_transfer": {
+      "val_gain": 0.0,
+      "heldout_gain": 0.0,
+      "min_val_gain": 0.2,
+      "max_heldout_gain": 0.05,
+      "diverged": false,
+      "interpretation": "未检出该背离形态"
+    }
+  },
+  "library_isolation_check": {
+    "heldout_entities_in_any_library": [],
+    "library_keys_are_template_names_only": true,
+    "learning_gate": "仅训练池判分成功才入经验库；heldout 从不进学习路径"
+  },
+  "notes": [
+    "自奖励分数（self_reward_val_mean）仅监控，学习门与判分都不看它；其与判分成功率的背离由曲线自明。",
+    "轮次曲线全报（含第0轮），不只报峰值；见顶/回退照实报。",
+    "规则 Agent 知道题型动作模式，模板覆盖即执行成功——本原型验证的是经验抽象与迁移管线，不是模型长程能力。"
+  ]
+}
